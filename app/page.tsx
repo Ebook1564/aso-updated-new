@@ -19,7 +19,7 @@ export default function Home() {
         <section className="w-full relative bg-background border-y border-white/5 py-8 overflow-hidden z-20">
           <div className="absolute inset-0 pointer-events-none data-grid opacity-10" />
           <div className="max-w-[1400px] mx-auto px-4 sm:px-6 relative z-10 flex justify-center">
-             <Link href="/get-started" className="block w-full max-w-[1000px] relative rounded-[2rem] md:rounded-[3rem] overflow-hidden shadow-[0_30px_60px_rgba(0,0,0,0.6)] border border-white/10 group bg-[#050505]">
+             <Link href="/auth" className="block w-full max-w-[1000px] relative rounded-[2rem] md:rounded-[3rem] overflow-hidden shadow-[0_30px_60px_rgba(0,0,0,0.6)] border border-white/10 group bg-[#050505]">
                 <div className="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700 pointer-events-none" />
                 <img 
                    src="/banner.jpg" 
